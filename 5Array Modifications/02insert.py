@@ -5,7 +5,7 @@ arr = np.array([1,2,3,4,5])
 print(arr)
 
 new_arr = np.insert(arr,2,9)
-print(new_arr)
+print(new_arr) 
 
 
 # insert in 2d-Array  :- syntax = np.insert(arr_2d , index , value ,axis = 0 ) 

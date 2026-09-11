@@ -4,7 +4,6 @@ import numpy as np
 arr2 = np.array([[10,20,30],
                  [40,50,60]])
 
-
 # indexing
 print(arr2[1,1]) 
 print(arr2[1,2])

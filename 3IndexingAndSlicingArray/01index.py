@@ -17,3 +17,4 @@ print(arr[:4])
 print(arr[::2]) # pick every 2nd element // syntax :- arr[start:stop:step]
 print(arr[::-1]) # reverse the array
 
+

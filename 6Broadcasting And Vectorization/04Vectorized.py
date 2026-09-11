@@ -2,11 +2,11 @@
 
 # 1. without vectorization --------->
 
-# list1 = [1,2,3,4,5]
-# list2 = [6,7,8,9,10]
+list1 = [1,2,3,4,5]
+list2 = [6,7,8,9,10]
 
-# result = [x+y for x,y in zip(list1,list2)] # loop to add two lists element-wise
-# print(result)
+result = [x+y for x,y in zip(list1,list2)] # loop to add two lists element-wise
+print(result)
 
 
 # 2. With Vectorization --> Vectorization allows us to perform operations 

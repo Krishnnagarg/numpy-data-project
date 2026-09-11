@@ -7,5 +7,6 @@ print(arr)
 
 print(np.isnan(arr)) # to check which values are nan
 
-print(np.nan == np.nan) # nan is not equal to nan
+print(np.nan == np.nan) # nan is equal to nan
 print(np.nan != np.nan) # nan is not equal to nan
+
